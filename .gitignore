@@ -1,6 +1,7 @@
 bin/
 *.class
 .metadata/
-.settings/
+.settings/*
+!.settings/org.eclipse.core.resources.prefs
 .idea/
 .DS_Store
